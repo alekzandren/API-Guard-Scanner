@@ -1,5 +1,12 @@
 # API-Guard-Scanner
 
+[![Python](https://img.shields.io/badge/Python-3.13%2B-blue.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen.svg?style=flat-square)](https://github.com/alekzandren/api-guard-scanner)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blueviolet.svg?style=flat-square)](https://github.com/alekzandren/api-guard-scanner)
+[![Security: OWASP API](https://img.shields.io/badge/Security-OWASP%20API%20Top%2010-red.svg?style=flat-square)](https://owasp.org/www-project-api-security/)
+[![Powered by: Pydantic v2](https://img.shields.io/badge/Powered%20by-Pydantic%20v2-e92063.svg?style=flat-square)](https://docs.pydantic.dev/)
+
 An advanced, asynchronous Python-based security tool designed to audit API endpoints for missing critical security headers. Built with modern Python 3.13 features, `httpx`, `pydantic-settings` and `Pydantic v2` following **Security by Design** principles and **OWASP API Security Top 10** best practices.
 
 ## Key Features
