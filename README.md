@@ -42,7 +42,7 @@ The scanner checks for the missing presence of the following critical security h
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/API-Guard-Scanner.git](https://github.com/your-username/API-Guard-Scanner.git)
+git clone [https://github.com/alekzandren/API-Guard-Scanner.git](https://github.com/your-username/API-Guard-Scanner.git)
 cd API-Guard-Scanner
 ```
 
